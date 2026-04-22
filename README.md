@@ -289,7 +289,7 @@ See `docs/` for detailed guides:
 - `CUDA was requested but no CUDA device is available`:
   - Set `runtime.device` to `auto` or `cpu`.
 - Empty split errors (`No images found in dataset split`):
-  - Verify the folder structure and image extensions in `dataset.image_extensions`.
+  - Verify the folder structure and image extensions in `dataset.image_extensions`..
 
 ## License
 
